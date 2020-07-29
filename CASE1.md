@@ -55,7 +55,7 @@ The below diagram represents how the input transforms in each phase.
  
 ### Implementation
 
-a)Implementing mapreduce using spark with a simple example.
+### a)Implementing mapreduce using spark with the example given.
 
 1.Here the input taken is the first attribute indicates the user and the second attribute indicates the friend of the user.
 
@@ -83,7 +83,7 @@ Input:
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/8.png)
  
  
-b)Implementing mapreduce using spark data set given.
+### b)Implementing mapreduce using spark data set given.
 
 1.The facebook_combined data is taken as the input.
 
