@@ -15,14 +15,15 @@ Zakari, Abdulmuhaymin. Class ID of 25
 Big data is the trend these days when it comes to major businesses specialized in technology development. In this course, the students were exposed to many kinds of platforms and techniques that should help facilitate the process of learning these technologies. In this exam, the students should start working on different tasks regarding Apache Spark, which is a platform that works on top of the Hadoop file system. in this wiki, we will be walking through the solving process of case 4, which is to perform page ranking techniques on selective datasets. So with no further due, let's get started!
 
 ### Idea
-The idea is the project is to perform many techniques based on spark platform to solve different kinds of issues that have some sort of relationship to big data in general. one of those cases is pageranking, and we will be solving such an issue in the wiki.
+The idea is the project is to perform many techniques based on spark platform to solve different kinds of issues that have some sort of relationship to big data in general. one of those cases is page ranking, and we will be solving such an issue in the wiki.
 ### Algorithm
 
 
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-4/Screenshots/Annotation%202020-07-29%20191228.jpg)
 
 Page ranking is one of google's invention that helps to rank online websites based on how many pages there are pointing toward a specific page. Suppose we have a youtube link that many pages pointing toward it, this link will be assigned many ranks based on that, thus, it will get a higher probability of showing in the first results of the search engine results and so on.
-
+### Usage in the world today
+Page ranking is one of the most well-knowing algorithms that widely and mainly used by search engines in order to rank every web page available on the internet. this will result in many useful outputs such as who gets to be placed on the first page on that search engine based on their high priorities and number of pointers toward one specific page. 
 ### Dataset
 
 The instructor gave the student the chance to decide which dataset to work on among several selective datasets. The team has decided to work on the following dataset: [https://www.kaggle.com/stkbailey/nashville-meetup](https://www.kaggle.com/stkbailey/nashville-meetup)
@@ -77,6 +78,19 @@ The results as it's shown contain the group names since the were compared to the
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-4/Screenshots/Annotation%202020-07-29%20191539.jpg)
 
 The second resulting file is the edges with their new weights. This is also a generated column to posses the new weights comparing to the previous values.
+### Challenges
+This part of the project did not face any serious challenges thankfully, the only issue that appeared only my side is that the virtual image I'm using stopped working for some reason and I had to re-implement the environment on my windows machine, and thankfully that was flawless.
+
+### Milestones
+This segment or statement of this project had two main milestones. The first one is the search part, where I was looking deeply in the dataset we have as well as the praphX library I'll be working on for the next few days. The second one is the implementation where I started working this problem directly and started connecting the dots, literally!
+
+### Team members' contributions
+Each member of the team handled one problem, and it's figured as the following:
+
+1. Roshini varada -- Hadoop MapReduce Algorithm -- https://github.com/RoshiniVarada/BDP_Project2/wiki/CASE1
+1. Sarika Reddy Kota -- Spark Data Frames -- https://github.com/RoshiniVarada/BDP_Project2/wiki/CASE2
+1. Pallavi Arikatla -- Spark streaming -- https://github.com/RoshiniVarada/BDP_Project2/wiki/CASE3
+1. Zakari, Abdulmuhaymin -- Spark Graphx -- https://github.com/RoshiniVarada/BDP_Project2/wiki/CASE4
 
 ### Conclusion
 
