@@ -6,7 +6,7 @@
 
 **Pallavi Arikatla       -- Spark streaming task**
 
-**Zakari, Abdulmuhaymin  -- Spark GraphX task**
+**Zakari, Abdulmuhaymin  -- Spark Graphx task**
 
 # **Idea:**
 
@@ -32,21 +32,25 @@ Github
 
 # **Implementation:**
 
-i) For the initial setup, Install pyspark, findspark and then initialize the findspark.
+* For the initial setup, Install pyspark, findspark and then initialize the findspark.
 
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-2/Outputs/1.PNG)
 
 ## **a) Create a Spark DataFrame using one of datasetsandtry to use all different StructType.**
 
-i)First Create a data frame using the world cup matches data set and then rename the columns.
+* First Create a data frame using the world cup matches data set and then rename the columns.
 
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-2/Outputs/creating_dataframe.PNG)
 
+* Rename the columns and then printing the schema.
+
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-2/Outputs/3.PNG)
+
+* Now Change the required columns into integer data type
 
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-2/Outputs/4.PNG)
 
-## ** b) Perform 10 intuitive questions in Dataset**
+## **b) Perform 10 intuitive questions in Dataset**
 
 ### **QUERY 1:**
 
@@ -64,7 +68,7 @@ To find the top 10 matches with highest number of goals.
 
 To find the number of matches held year wise.
 
-1[](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-2/Outputs/Query_3.PNG)
+![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-2/Outputs/Query_3.PNG)
 
 ### **QUERY 4:**
 
@@ -116,7 +120,7 @@ To find the number of matches played in the year 1954.
 
 ## **c) Perform any 5 queries in Spark RDD’s and Spark Data Frames.**
 
-i) Create RDD with the data set worldcup matches and ran queries on data frame.
+* Create RDD with the data set worldcup matches and ran queries on data frame.
 
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-2/Outputs/Create_Rdd.PNG)
 
@@ -160,7 +164,7 @@ To fetch records where country is USA.
 
 ## **Challenges Faced:**
 
-It was bit challenging to write the queries which differentiate itself with other queries being used and also tried to perform above queries which are different from one another.
+It was bit challenging to write the queries which differentiate itself with other queries being used. I also tried to perform above queries which are different from one another.
 
 ## **Milestones and Integration of the Project:**
 
@@ -185,3 +189,7 @@ Use-case4: Spark Graphx
 Project-link- https://github.com/RoshiniVarada/BDP_Project2/tree/master/CASE-4
 
 Wiki-link-- https://github.com/RoshiniVarada/BDP_Project2/wiki/CASE4
+
+## **VIDEO LINK:**
+
+
