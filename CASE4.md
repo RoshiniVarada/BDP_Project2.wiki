@@ -84,6 +84,9 @@ This part of the project did not face any serious challenges thankfully, the onl
 ### Milestones
 This segment or statement of this project had two main milestones. The first one is the search part, where I was looking deeply in the dataset we have as well as the praphX library I'll be working on for the next few days. The second one is the implementation where I started working this problem directly and started connecting the dots, literally!
 
+### Video 
+Please follow this link to see a demonstration video for this wiki: [https://youtu.be/7_oNwUCLTbU](https://youtu.be/7_oNwUCLTbU)
+
 ### Team members' contributions
 Each member of the team handled one problem, and it's figured as the following:
 
