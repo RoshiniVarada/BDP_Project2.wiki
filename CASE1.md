@@ -82,24 +82,25 @@ Input:
 
 ![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/8.png)
  
- 
+![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/9.png)
+
 ### b)Implementing mapreduce using spark data set given.
 
 1.The facebook_combined data is taken as the input.
 
-![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/9.png)
+![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/10.png)
  
 2.Output after grouping.
 
-![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/10.png)
+![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/11.png)
  
 3.Output after mapping
 
-![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/11.png)
+![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/12.png)
  
 4.The final output after reduction.
  
-![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/12.png)
+![](https://github.com/RoshiniVarada/BDP_Project2/blob/master/CASE-1/Screenshots/13.png)
 
 ## Challenges faced 
 
